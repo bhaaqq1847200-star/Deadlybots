@@ -1,0 +1,27 @@
+{
+  "1534718696319225896": {
+    "number": 1,
+    "sectionId": 7,
+    "sectionName": "Store Team | تكتات المتجر ",
+    "userId": "1135006772881539152",
+    "guildId": "1485800860301918271",
+    "channelId": "1534718696319225896",
+    "answers": [],
+    "status": "deleted",
+    "claimedBy": null,
+    "createdAt": "2026-08-06T00:24:11.026Z",
+    "saveChannel": "1490893480849834004",
+    "categoryId": "1490892754526408746",
+    "closedCategoryId": "1490892754526408746",
+    "countPoints": true,
+    "supportRoles": [
+      "1490892664990863551",
+      "1490892615392952440"
+    ],
+    "closedBy": "1135006772881539152",
+    "closedAt": "2026-08-06T00:24:36.508Z",
+    "closeReason": "تمت خدمة العضو",
+    "deletedBy": "1533571366987628694",
+    "deletedAt": "2026-08-06T01:10:52.037Z"
+  }
+}
