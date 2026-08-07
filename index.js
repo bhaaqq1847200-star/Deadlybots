@@ -1,4 +1,4 @@
-
+const token = process.env.TOKEN; // اسم حالة البوت أو التوكن
 const statusname = `Deadly Fight`; // اسم حالة البوت
 
 const serverid = '1485800860301918271'; // ايدي سيرفر
